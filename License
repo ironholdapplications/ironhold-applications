@@ -1,11 +1,16 @@
-Copyright (c) 2026 Ironhold Industries LLC. All rights reserved.
-
-This website and all of its content, including text, graphics, logos,
-images, and code, are the property of Ironhold Industries LLC and are
-protected by United States copyright law.
-
-No part of this website may be copied, reproduced, distributed,
-modified, or republished, in whole or in part, without prior written
-permission from Ironhold Industries LLC.
-
-For permission requests, contact: IronholdApplications@gmail.com
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copyright - Ironhold Industries LLC</title>
+</head>
+<body>
+  <h1>Copyright Notice</h1>
+  <p>Copyright &copy; 2026 Ironhold Industries LLC. All rights reserved.</p>
+  <p>This website and all of its content, including text, graphics, logos, images, and code, are the property of Ironhold Industries LLC and are protected by United States copyright law.</p>
+  <p>No part of this website may be copied, reproduced, distributed, modified, or republished, in whole or in part, without prior written permission from Ironhold Industries LLC.</p>
+  <p>For permission requests, contact: <a href="mailto:ironholdapplications@gmail.com">ironholdapplications@gmail.com</a></p>
+  <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>
